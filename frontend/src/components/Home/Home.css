@@ -1,0 +1,263 @@
+/* General Body and Main Container */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap');
+.main-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  .background-video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+  }
+  
+  .button-wrapper-static {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+  }
+  
+  .custom-button {
+    font-weight: bold;
+    font-size: 1.5rem;
+    padding: 0.75rem 2rem;
+    box-shadow: 0 0 10px #ffe81f;
+  }
+  
+  .crawl-container {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    perspective: 1000px;
+    overflow: hidden;
+    z-index: 1;
+    pointer-events: none; /* let clicks pass through */
+  }
+
+  .crawl p:first-of-type {
+    font-size: 4rem;
+    text-align: center;
+  }
+  
+  .crawl p:nth-of-type(2) {
+    font-size: 2.8rem;
+    line-height: 1.6;
+    max-width: 800px;
+    color: white;
+    margin: 0 auto;
+    text-align: justify;
+    margin: 0 auto;
+    font-weight: normal;
+  }
+  
+  .crawl {
+    position: absolute;
+    width: 100%;
+    bottom: -100%;
+    font-family: 'Museo-sans', sans-serif;
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-align: center;
+    text-shadow: 2px 2px 4px #000;
+    animation: crawl-animation 20s linear infinite;
+    transform: rotateX(35deg);
+    transform-origin: bottom center;
+  }
+  
+  @keyframes crawl-animation {
+    0% {
+        bottom: -100px;
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        bottom: 100vh;
+        opacity: 0;
+    }
+}
+  
+.crawl-container {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  perspective: 1000px;
+  overflow: hidden;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.crawl {
+  position: absolute;
+  width: 80%;
+  margin: 0 auto;
+  left: 50%;
+  transform: translateX(-50%) rotateX(25deg);
+  bottom: -100%;
+  animation: crawl-animation 40s linear infinite;
+  text-align: justify;
+  color: #ffe81f;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: bold;
+  text-shadow: 1px 1px 2px #000;
+}
+
+.crawl p:first-of-type {
+  font-size: 2.5rem;
+  text-align: center;
+}
+
+.crawl p:nth-of-type(2) {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 2rem auto;
+  text-align: justify;
+  font-weight: normal;
+}
+
+@keyframes crawl-animation {
+  0% {
+    bottom: -100%;
+    opacity: 1;
+  }
+  100% {
+    bottom: 100%;
+    opacity: 0;
+  }
+}
+
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+.main-container {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    overflow: hidden;
+    background-color: none;
+}
+
+.background-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the video covers the container */
+    z-index: -1; /* Sends the video behind the content */
+}
+
+/* Header container for centering */
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Ensures content is centered horizontally */
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 20px;
+    width: 100%;
+    padding: 0 20px; /* Optional: adds padding for smaller screens */
+}
+
+/* Main heading styles */
+.main-heading {
+    font-size: 4rem; /* Large but clean font size */
+    font-weight: 700; /* Bold for impact */
+    letter-spacing: 1.5px; /* Adds some space between characters */
+    text-transform: uppercase; /* Makes the title stand out more */
+    margin: 30 0 20px 0; /* Adds space below the heading */
+    color: #f7f7f7; /* Slightly off-white for a softer appearance */
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8); /* Adds depth */
+    max-width: 100%; /* Ensure it does not overflow */
+}
+
+/* Sub-heading (description) styles */
+.sub-heading {
+    font-size: 2rem; /* Smaller, subtle sub-heading */
+    font-weight: 400; /* Lighter weight for contrast */
+    margin: 0;
+    color: #d1d1d1; /* Lighter gray for a cleaner look */
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7); /* Subtle shadow */
+    max-width: 800px; /* Limits the width for better readability */
+    line-height: 1.6; /* Improves readability */
+    text-align: center; /* Center text horizontally */
+}
+
+/* Text wrapper for background styling */
+.text-wrapper {
+    padding: 20px 40px; /* Generous padding for better text spacing */
+    border-radius: 12px; /* Smooth rounded corners */
+    margin-bottom: 20px; /* Add some spacing between text blocks */
+    transition: transform 0.3s ease; /* Smooth transition for any future animations */
+    display: flex; /* Flexbox for centering content */
+    justify-content: center; /* Center horizontally */
+    width: 100%; /* Ensure wrapper takes up full width */
+}
+
+/* Optional hover effect for text box */
+.text-wrapper:hover {
+    transform: scale(1.05); /* Slightly enlarge on hover */
+}
+
+.custom-button {
+    width: 300px !important; /* Increase the width of the button */
+    height: 80px;
+    border-radius: 25px;
+    background-color: orange; /* Change button color to orange */
+    font-weight: bold; /* Make the text bold */
+    border-width: 3px;
+    border-color: white; /* Ensure the border color matches the button color */
+    text-align: center;
+    display: flex; /* Use flexbox for vertical alignment */
+    align-items: center; /* Center items vertically */
+    justify-content: center; /* Center items horizontally */
+    font-size: 1.5rem; /* Increase text size */
+    font-family: 'work sans', sans-serif; /* Change font family */
+    transition: background-color 0.5s ease, border-color 0.5s ease, transform 0.5s ease; /* Add transition for hover effects */
+}
+
+.custom-button:hover {
+    background-color: #ff8c00; /* Darken the button color on hover */
+    border-color: white; /* Darken the border color on hover */
+    transform: scale(1.07); /* Slightly enlarge on hover */
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    .main-heading {
+        font-size: 2.5rem;
+    }
+
+    .sub-heading {
+        font-size: 1.2rem;
+    }
+
+    .text-wrapper {
+        padding: 15px 25px;
+    }
+}
+
